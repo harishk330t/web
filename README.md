@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Integrated College Management & Student Services Portal
 
 A database-driven web portal built with **Core PHP 8+ (PDO)**, **MySQL 8 / MariaDB**, **HTML5**, **CSS3**, **JavaScript**, **jQuery + AJAX**, and **Bootstrap 5** (grid, utilities, off-canvas/modals).
@@ -73,3 +74,6 @@ A database-driven web portal built with **Core PHP 8+ (PDO)**, **MySQL 8 / Maria
 11. `11_mobile_360px.png` — Mobile responsive drawer, bottom bar & stacked table cards (`360px`)
 =======
 # Webb
+=======
+
+>>>>>>> 07c79efb540bc9edee90ba2df58446dfe77103e4
